@@ -2898,5 +2898,25 @@
   "rating": "pinocchio",
   "hash": "395f7ed6228900a9",
   "by": "openai/gpt-oss-120b"
+ },
+ "41772": {
+  "rating": "pinocchio",
+  "hash": "d58c321c5fb20f94",
+  "by": "openai/gpt-oss-120b"
+ },
+ "41774": {
+  "rating": "pinocchio",
+  "hash": "db14ed876faa88ed",
+  "by": "openai/gpt-oss-120b"
+ },
+ "41778": {
+  "rating": "non_valutabile",
+  "hash": "48024c8a8f610121",
+  "by": "openai/gpt-oss-120b"
+ },
+ "41779": {
+  "rating": "non_valutabile",
+  "hash": "0753fec108658344",
+  "by": "openai/gpt-oss-120b"
  }
 }
